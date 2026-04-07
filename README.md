@@ -1,10 +1,10 @@
 # Handson_L11_CC
-📊 AWS Data Processing & SQL Analysis Project
+# 📊 AWS Data Processing & SQL Analysis Project
 📌 Overview
 
 This project demonstrates an end-to-end data processing workflow using AWS services and SQL queries. The goal was to ingest data, store it in S3, process/catalog it, and execute SQL queries to extract insights.
 
-All SQL query scripts and their corresponding CSV outputs are included in this repository.
+All SQL query scripts and their corresponding outputs are included in the document.
 
 🧰 Tech Stack
 AWS S3 – Data storage
@@ -44,49 +44,59 @@ Extract meaningful insights
 Perform aggregations and filtering
 Validate data consistency
 
-### Screenshots
+# Screenshots
 
-# 🪣 S3 Bucket
+## 🪣 S3 Bucket
 
  
  
+<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/62c55bb1-a042-41a0-bdc9-8d6b6bbb4d08" />
  
-<img width="468" height="609" alt="image" src="https://github.com/user-attachments/assets/38650f30-1fc4-409c-a0b6-d8c750a64ff4" />
+<img width="468" height="280" alt="image" src="https://github.com/user-attachments/assets/8f88b688-dda0-4ac4-9f1a-1fef995a5c29" />
+
 <img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/3bac52f4-b4fa-43e3-818a-3b0dd17951c2" />
 
 
-# 🧬 Glue Crawler
+## 🧬 Glue Crawler
 
 <img width="468" height="284" alt="image" src="https://github.com/user-attachments/assets/9dfa253b-109b-43e3-83ca-b76d87cc1796" />
 
 
-# 🔐 IAM Role
+## 🔐 IAM Role
 
 <img width="468" height="288" alt="image" src="https://github.com/user-attachments/assets/eba404de-4a72-4d0b-946b-82f318298884" />
 
 
-# 📈 CloudWatch Logs
+## 📈 CloudWatch Logs
 
 <img width="468" height="286" alt="image" src="https://github.com/user-attachments/assets/bb5eabdb-81b1-4bb1-810a-c83d890a24cb" />
 
-# SQL Query Execution in AWS Athena
+## SQL Query Execution in AWS Athena
+
+<img width="468" height="305" alt="image" src="https://github.com/user-attachments/assets/f5c0d55d-dc69-4ea9-ad92-8357459cfb4a" />
+
+<img width="468" height="302" alt="image" src="https://github.com/user-attachments/assets/d954498a-ee4b-4a3e-a3f7-e08fdb16ab4a" />
+
+<img width="468" height="310" alt="image" src="https://github.com/user-attachments/assets/3d60ed63-9040-4169-a64f-34ac75830eef" />
+
+<img width="468" height="274" alt="image" src="https://github.com/user-attachments/assets/c04dbfc0-d932-48a8-b7c2-ed9a8bde51d1" />
+
+<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/e99cd995-f2ae-464f-8cc6-46170b607e9d" />
+
+<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/4d1351a3-9889-4287-8767-eab1e036a216" />
+
+<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/9ee3a088-629c-4212-beb2-5699b12f2394" />
+
+<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/146c2040-52f4-475b-b307-c7d65108351e" />
+
+<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/6d6bb8ac-3bd5-4c6f-a4ff-173320b1e003" />
  
- 
-<img width="468" height="627" alt="image" src="https://github.com/user-attachments/assets/1a311b54-ca9b-435f-b425-a849718e9592" />
-
- 
- 
-<img width="468" height="605" alt="image" src="https://github.com/user-attachments/assets/bf9ff29a-0c9c-42de-aa78-20484044b1c5" />
-
-<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/2458e792-c91a-49df-ac6f-5e5040596ca8" />
+<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/b9a31a3f-576a-4f27-8bfc-93d752ffba3b" />
 
 
-<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/97ed9343-daf7-498c-85d0-319db1f18146" />
 
-<img width="468" height="317" alt="image" src="https://github.com/user-attachments/assets/8a384e0f-38fd-462b-be4a-6c7ff462447a" />
+## ✅ Key Highlights
 
-
-✅ Key Highlights
 End-to-end AWS data pipeline setup
 Automated schema detection using Glue
 Secure role-based access via IAM
